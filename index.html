@@ -281,6 +281,14 @@
       font-family: 'JetBrains Mono', 'Inter', monospace;
     }
 
+    #steps-container div.math {
+      display: flex;
+      width: 100%;
+      direction: ltr;
+      text-align: left;
+      justify-content: flex-start;
+    }
+
     .frac {
       display: inline-flex;
       flex-direction: column;
@@ -811,13 +819,58 @@
       </div>
     </main>
 
-    <!-- Clean Minimal Footer (deployment text removed as requested) -->
-    <footer class="mt-10" style="border-top:1px solid var(--border);background:var(--header-bg)">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex items-center justify-center text-sm">
-        <div class="font-medium" style="color:var(--ink-secondary)">
-          <span data-i18n="writtenBy">نوشته شده توسط</span>
-          <a href="https://pimx.pages.dev" target="_blank" rel="noopener noreferrer"
-            class="brand-font font-bold underline underline-offset-4 transition px-1" style="color:var(--signal)">PIMX</a>
+    <!-- Architectural Footer -->
+    <footer class="mt-12" style="border-top:1px solid var(--border);background:var(--header-bg);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6" style="border-bottom:1px solid var(--border)">
+          <!-- Brand & Tagline -->
+          <div class="space-y-2 max-w-md">
+            <div class="flex items-center gap-2.5">
+              <span class="w-2.5 h-2.5 rounded-full" style="background:var(--signal);box-shadow:0 0 10px var(--signal)"></span>
+              <span class="text-lg font-bold brand-font" style="color:var(--ink)" dir="ltr">PIMXCOMP</span>
+              <span class="text-[10px] font-mono uppercase tracking-widest px-2 py-0.5 rounded-full" style="background:var(--signal-soft);color:var(--signal);border:1px solid rgba(255,87,34,0.28)" dir="ltr">3D LAB</span>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed" style="color:var(--ink-muted)" data-i18n="footerTagline">
+              آزمایشگاه سه‌بعدی اعداد مختلط — تجسم فوری ریشه‌ها، توان‌ها و تبدیل فرم دکارتی به قطبی با حل گام‌به‌گام.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="flex flex-wrap items-center gap-2">
+            <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_COMP" target="_blank" rel="noopener noreferrer"
+              class="ctrl-btn px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5" dir="ltr">
+              <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+              GitHub
+            </a>
+            <a href="https://pimx.pages.dev" target="_blank" rel="noopener noreferrer"
+              class="ctrl-btn px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5" dir="ltr">
+              <span class="w-1.5 h-1.5 rounded-full" style="background:var(--brass)"></span>
+              PIMX Ecosystem
+            </a>
+            <a href="https://pimxcomp.pages.dev" target="_blank" rel="noopener noreferrer"
+              class="ctrl-btn px-3 py-1.5 rounded-lg text-xs font-semibold" dir="ltr">
+              Cloudflare Pages
+            </a>
+            <a href="https://pimxcomp.vercel.app" target="_blank" rel="noopener noreferrer"
+              class="ctrl-btn px-3 py-1.5 rounded-lg text-xs font-semibold" dir="ltr">
+              Vercel
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs" style="color:var(--ink-dim)">
+          <div class="font-medium flex items-center gap-1.5 flex-wrap justify-center">
+            <span data-i18n="writtenBy">نوشته شده توسط</span>
+            <a href="https://github.com/MOHAMMADREZAABEDINPOOR" target="_blank" rel="noopener noreferrer"
+              class="brand-font font-bold underline underline-offset-4 transition" style="color:var(--signal)">PIMX</a>
+            <span>·</span>
+            <span class="font-mono" dir="ltr">Mohammadreza Abedinpoor</span>
+          </div>
+          <button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+            class="ctrl-btn px-3 py-1 rounded-lg text-xs font-medium flex items-center gap-1.5">
+            <span data-i18n="backToTop">بازگشت به بالا</span>
+            <span>↑</span>
+          </button>
         </div>
       </div>
     </footer>
@@ -973,6 +1026,8 @@
           demoivreRoot: 'دموآور و ریشه n-ام',
           q1Short: 'ربع ۱:', q2Short: 'ربع ۲:', q3Short: 'ربع ۳:', q4Short: 'ربع ۴:',
           writtenBy: 'نوشته شده توسط',
+          footerTagline: 'آزمایشگاه سه‌بعدی اعداد مختلط — تجسم فوری ریشه‌ها، توان‌ها و تبدیل فرم دکارتی به قطبی با حل گام‌به‌گام.',
+          backToTop: 'بازگشت به بالا',
           closeBtn: 'بستن ✕',
           nextKey: 'بعدی',
           modalTitle: 'جدول یادآوری مثلثاتی و نکات جزوه',
@@ -1051,6 +1106,8 @@
           demoivreRoot: "De Moivre & n-th Root",
           q1Short: 'Q1:', q2Short: 'Q2:', q3Short: 'Q3:', q4Short: 'Q4:',
           writtenBy: 'Built by',
+          footerTagline: '3D Complex Numbers Laboratory — Real-time visualization of roots, powers, and Cartesian-to-polar step-by-step solutions.',
+          backToTop: 'Back to top',
           closeBtn: 'Close ✕',
           nextKey: 'Next',
           modalTitle: 'Trigonometric Reference & Notes',
