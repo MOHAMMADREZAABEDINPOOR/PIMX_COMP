@@ -836,10 +836,19 @@
       </div>
 
       <div id="kb-sym-row" class="grid grid-cols-6 gap-1.5" dir="ltr">
-        <button type="button" class="kb-key kb-key-rad py-2 rounded-lg text-sm font-bold" data-kb="√">√</button>
+        <button type="button" class="kb-key kb-key-rad py-2 rounded-lg text-sm font-bold" data-kb="√" title="رادیکال">√</button>
+        <button type="button" class="kb-key kb-key-rad py-2 rounded-lg text-xs font-bold" data-kb="√(" title="رادیکال پرانتز">√( )</button>
         <button type="button" class="kb-key kb-key-rad py-2 rounded-lg text-xs font-bold" data-kb="√2">√2</button>
         <button type="button" class="kb-key kb-key-rad py-2 rounded-lg text-xs font-bold" data-kb="√3">√3</button>
         <button type="button" class="kb-key kb-key-op py-2 rounded-lg text-xs font-bold" data-kb="π">π</button>
+        <button type="button" class="kb-key kb-key-op py-2 rounded-lg text-xs font-bold" data-kb="^" title="توان">xⁿ</button>
+      </div>
+
+      <div id="kb-frac-row" class="grid grid-cols-6 gap-1.5" dir="ltr">
+        <button type="button" class="kb-key kb-key-rad py-2 rounded-lg text-xs font-bold" data-kb="/" title="خط کسری">a/b</button>
+        <button type="button" class="kb-key kb-key-op py-2 rounded-lg text-xs font-bold" data-kb="1/2">1/2</button>
+        <button type="button" class="kb-key kb-key-op py-2 rounded-lg text-[11px] font-bold" data-kb="√2/2">√2/2</button>
+        <button type="button" class="kb-key kb-key-op py-2 rounded-lg text-[11px] font-bold" data-kb="√3/2">√3/2</button>
         <button type="button" class="kb-key kb-key-op py-2 rounded-lg text-xs font-bold" data-kb="(">(</button>
         <button type="button" class="kb-key kb-key-op py-2 rounded-lg text-xs font-bold" data-kb=")">)</button>
       </div>
@@ -1209,9 +1218,10 @@
         s = s.replace(/(\d)\s*(sqrt|pi|π|\()/gi, '$1*$2').replace(/\)\s*(\d|sqrt|pi|π|\()/gi, ')*$1');
         const lower = s.toLowerCase().replace(/π/g, 'pi');
         const check = lower.replace(/sqrt/g, '').replace(/pi/g, '');
-        if (!/^[0-9+\-*/().\s]+$/.test(check)) return NaN;
+        if (!/^[0-9+\-*/^().\s]+$/.test(check)) return NaN;
         try {
-          const val = Function('"use strict"; return (' + lower.replace(/sqrt/g, 'Math.sqrt').replace(/pi/g, 'Math.PI') + ');')();
+          const jsExpr = lower.replace(/\^/g, '**').replace(/sqrt/g, 'Math.sqrt').replace(/pi/g, 'Math.PI');
+          const val = Function('"use strict"; return (' + jsExpr + ');')();
           return typeof val === 'number' && Number.isFinite(val) ? val : NaN;
         } catch (e) { return NaN; }
       }
@@ -1627,6 +1637,7 @@
         state.activeInputId = inputId; state.kbOpen = true;
         document.getElementById('kb-active-label').textContent = getFieldLabel(inputId);
         document.getElementById('kb-sym-row').style.display = inputId === 'input-n' ? 'none' : 'grid';
+        document.getElementById('kb-frac-row').style.display = inputId === 'input-n' ? 'none' : 'grid';
         positionFloatingKeyboard(el);
         document.getElementById('floating-kb').classList.add('open');
       }
