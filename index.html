@@ -509,18 +509,31 @@
       }
     }
 
-    @media (max-width: 360px) {
+    @media (max-width: 380px) {
       .header-bar > div {
-        padding-left: 0.5rem;
-        padding-right: 0.5rem;
+        padding-left: 0.45rem;
+        padding-right: 0.45rem;
         gap: 0.25rem;
       }
+      .header-bar img {
+        width: 1.6rem;
+        height: 1.6rem;
+      }
       .header-bar h1 {
-        font-size: 0.92rem;
+        font-size: 0.85rem;
       }
       #btn-ref-toggle {
         padding: 0.25rem 0.4rem;
         font-size: 0.65rem;
+        white-space: nowrap;
+      }
+      #btn-lang-toggle {
+        padding: 0.25rem 0.35rem;
+        font-size: 0.65rem;
+      }
+      #btn-theme-toggle {
+        width: 1.75rem;
+        height: 1.75rem;
       }
       #scene-container {
         height: 260px;
