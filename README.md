@@ -1,76 +1,70 @@
-<div align="center">
+<!-- PIMX README · PIMX_COMP · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxcomp.pages.dev"><img src="assets/pimx-readme/hero.svg" width="100%" alt="PIMX COMP: Complex numbers, but you can grab them and spin them."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxcomp.pages.dev"><img src="assets/pimx-readme/btn-live.svg" height="52" alt="OPEN LIVE"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_COMP"><img src="assets/pimx-readme/btn-x0.svg" height="52" alt="SOURCE"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
 
-**[🌐 English](README.md) · [🇮🇷 فارسی](README.fa.md)**
+<p align="center"><img src="assets/pimx-readme/01-toc.svg" width="100%" alt="chapters of the lab"/></p>
 
-[![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-pimxcomp.pages.dev-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://pimxcomp.pages.dev)
-[![Vercel](https://img.shields.io/badge/Vercel-pimxcomp.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://pimxcomp.vercel.app)
-![HTML5](https://img.shields.io/badge/HTML5-Single--File-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-3D%20Scene-202330?style=flat-square&logo=threedotjs)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-CDN-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<p align="center"><img src="assets/pimx-readme/02-story.svg" width="100%" alt="a lab, not a calculator"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/03-usecases.svg" width="100%" alt="who opens the lab"/></p>
 
-# ⚛️ PIMXCOMP
+<p align="center"><img src="assets/pimx-readme/04-argand.svg" width="100%" alt="one example, fully worked"/></p>
 
-**3D Complex Numbers Laboratory — آزمایشگاه سه‌بعدی اعداد مختلط**
+<p align="center"><img src="assets/pimx-readme/05-features.svg" width="100%" alt="what&#x27;s on the bench"/></p>
 
-An interactive, bilingual (**Persian / English**) 3D laboratory for exploring complex numbers, $n$-th roots, powers, and polar/trigonometric forms in real time—with step-by-step algebraic solutions, a built-in math keyboard, a trigonometric reference table, and a 3D Argand plane.
+<p align="center"><img src="assets/pimx-readme/06-spotlight.svg" width="100%" alt="type it like your notes"/></p>
 
-[🌐 Open on Cloudflare Pages](https://pimxcomp.pages.dev) · [▲ Open on Vercel](https://pimxcomp.vercel.app) · [💻 GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_COMP) · [🚀 PIMX Profile](https://github.com/MOHAMMADREZAABEDINPOOR)
+<p align="center"><img src="assets/pimx-readme/07-spotlight.svg" width="100%" alt="a plane that rescales itself"/></p>
 
-## ✨ What makes it interactive
+<p align="center"><img src="assets/pimx-readme/08-spotlight.svg" width="100%" alt="the working, not just the answer"/></p>
 
-| Experience | Included behavior |
-| :--- | :--- |
-| 🧊 3D Argand & Root Viewer | Interactive Three.js 3D scene with orbit drag, zoom, root polygons, and vector inspection |
-| 🧮 Step-by-Step Solutions | Detailed breakdown from Cartesian $a + bi$ to polar $(r, \theta)$ and $n$-th roots |
-| ⌨️ Floating Math Keyboard | Anchored popover keypad with radicals, fractions, $\pi$, $i$, and operators |
-| 📐 Trig Reference Table | Built-in quick-access trigonometric values table for standard angles |
-| 🌐 Two Languages | Persian RTL and English LTR with instant switching |
-| 🌗 Dark & Light Themes | Matte Obsidian (Dark) and Swiss Paper (Light) with radial View Transitions |
-| 📱 Fully Responsive | Fluid layout engineered from `300px` mobile screens up to desktop displays |
+<p align="center"><img src="assets/pimx-readme/09-walkthrough.svg" width="100%" alt="one session, click by click"/></p>
 
-## 🧭 How to use
+<p align="center"><img src="assets/pimx-readme/10-commands.svg" width="100%" alt="examples from the course notes"/></p>
 
-1. Choose an operation mode (roots, powers, or complex arithmetic).
-2. Enter real/imaginary parts or tap any input to open the floating math keyboard.
-3. Inspect the live formatted equation and step-by-step solution.
-4. Rotate, zoom, and select individual roots directly inside the 3D scene.
+<p align="center"><img src="assets/pimx-readme/11-flow.svg" width="100%" alt="inside the single file"/></p>
 
-## 🚀 Run locally
+<p align="center"><img src="assets/pimx-readme/12-stack.svg" width="100%" alt="made of"/></p>
 
-No build step or package installation is required—the entire application runs from `index.html`.
+<a id="run-locally"></a>
 
-```bash
+<p align="center"><img src="assets/pimx-readme/13-quick.svg" width="100%" alt="open it yourself"/></p>
+
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_COMP.git
 cd PIMX_COMP
-```
-
-Open `index.html` directly in any modern browser, or serve it with any static server:
-
-```bash
 npx --yes serve .
 ```
 
-## 🗺️ Architecture
+<p align="center"><img src="assets/pimx-readme/14-tree.svg" width="100%" alt="everything in the repo"/></p>
 
-```mermaid
-flowchart LR
-    U[User Input] --> K[Floating Math Keyboard]
-    U --> E[Complex Math Engine]
-    K --> E
-    E --> S[Step-by-Step Solver]
-    E --> V[Three.js 3D Scene]
-    T[Theme & i18n] --> U
-```
+<p align="center"><img src="assets/pimx-readme/15-limits.svg" width="100%" alt="where the lab stops"/></p>
 
-## 🌍 Deploy
+<p align="center"><img src="assets/pimx-readme/16-faq.svg" width="100%" alt="asked in class"/></p>
 
-This repository is a zero-build static site (`index.html` at the root):
+<p align="center"><img src="assets/pimx-readme/17-timeline.svg" width="100%" alt="two busy days of commits"/></p>
 
-- **Cloudflare Pages:** `npx wrangler pages deploy . --project-name=pimxcomp` → [pimxcomp.pages.dev](https://pimxcomp.pages.dev)
-- **Vercel:** `npx vercel --prod` → [pimxcomp.vercel.app](https://pimxcomp.vercel.app)
+<p align="center"><img src="assets/pimx-readme/18-activity.svg" width="100%" alt="the commit trail"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/19-related.svg" width="100%" alt="more for the study desk"/></p>
 
-Built by **Mohammadreza Abedinpoor** · Part of **PIMX**.
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY"><img src="assets/pimx-readme/btn-rel0.svg" height="46" alt="PIMX STUDY"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX"><img src="assets/pimx-readme/btn-rel1.svg" height="46" alt="PIMX ELTEX"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL"><img src="assets/pimx-readme/btn-rel2.svg" height="46" alt="PIMX PORTAL"/></a>
+</p>
+
+<p align="center"><img src="assets/pimx-readme/20-credits.svg" width="100%" alt="credits"/></p>
+
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.svg" width="100%" alt="Part of the PIMX family"/></a></p>
+
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.svg" height="52" alt="PIMX"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
